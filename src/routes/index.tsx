@@ -1,7 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BarChart3, ShieldCheck, Share2, Telescope, UserSearch, Trophy } from "lucide-react";
+import { BarChart3, ShieldCheck, Share2, Telescope, UserSearch, Trophy, Smartphone } from "lucide-react";
 
 import footyKpiLogo from "@/assets/footy-kpi-logo.png.asset.json";
+import { Button } from "@/components/ui/button";
+
+const APP_STORE_URL = "https://apps.apple.com/us/app/footy-kpi/id6810843277";
 
 const DESCRIPTION =
   "Footy KPI turns every match into a permanent football portfolio: stats, highlights, journal entries, and verified achievements in one shareable player profile.";
@@ -115,6 +118,12 @@ function Landing() {
               I already have an account
             </Link>
           </div>
+          <Button asChild variant="outline" className="mt-5 h-12 px-5">
+            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+              <Smartphone aria-hidden="true" />
+              Download on the App Store
+            </a>
+          </Button>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 pb-16">
@@ -155,6 +164,12 @@ function Landing() {
           </div>
           <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
             <span>Built for players, families, coaches, and recruiters.</span>
+            <Button asChild variant="link" className="h-auto p-0 text-foreground">
+              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+                <Smartphone aria-hidden="true" />
+                App Store
+              </a>
+            </Button>
             <Link to="/privacy" className="font-medium text-foreground hover:underline">
               Privacy Policy
             </Link>
