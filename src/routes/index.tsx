@@ -118,12 +118,21 @@ function Landing() {
               I already have an account
             </Link>
           </div>
-          <Button asChild variant="outline" className="mt-5 h-12 px-5">
-            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
-              <Smartphone aria-hidden="true" />
-              Download on the App Store
-            </a>
-          </Button>
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-5">
+            <Button asChild variant="outline" className="h-12 px-5">
+              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+                <Smartphone aria-hidden="true" />
+                Download on the App Store
+              </a>
+            </Button>
+            <img
+              src="/app-store-qr.svg"
+              alt="QR code for Footy KPI on the Apple App Store"
+              width={160}
+              height={160}
+              className="h-40 w-40 shrink-0 rounded-md"
+            />
+          </div>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 pb-16">
