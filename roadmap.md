@@ -3,7 +3,7 @@
 ## In progress
 
 ## Completed
-- [x] Add a scannable homepage QR code opening Footy KPI’s App Store listing.
+- [x] Remove the homepage App Store QR code and make the download button more prominent.
 - [x] Add verified Apple App Store download links to the homepage and footer.
 - [x] Send coach invitation emails from notify.footykpi.com and show pending invites on the coach dashboard.
 - [x] Fix trading card QR/share links to the real profile URL and add Share Profile buttons to the dashboard and public profile.
